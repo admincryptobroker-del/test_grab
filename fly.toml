@@ -1,7 +1,6 @@
-app = "test-grab"  # Change to your app name, it must match the app name on Fly.io
+app = "test-grab-hi3htq"
 kill_signal = "SIGINT"
 kill_timeout = 5
-processes = []
 
 [build]
 
@@ -12,11 +11,9 @@ processes = []
   auto_rollback = true
 
 [[services]]
-  http_checks = []
   internal_port = 5000
-  processes = ["app"]
   protocol = "tcp"
-  script_checks = []
+
   [services.concurrency]
     hard_limit = 25
     soft_limit = 20
